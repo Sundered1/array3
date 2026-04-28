@@ -26,6 +26,7 @@ bool input_from_console(vector<int>& data)
 
         data.push_back(value);
     }
- 
-   return true;
+
+    return true;
 }
+
